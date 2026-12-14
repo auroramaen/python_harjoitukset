@@ -18,8 +18,9 @@ Tehdyt tehtävät:
 
 - Tehtävä 1: 2p
 - Tehtävä 2: 2p
+- Tehtävä 3: 2p
 
-Yhteensä: 4p
+Yhteensä: 6p
 
 ### JS-moduuli 4
 
