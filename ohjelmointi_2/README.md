@@ -31,3 +31,14 @@ Tehdyt tehtävät:
 - Tehtävä 5: 5p
 
 Yhteensä: 11p
+
+### JS-moduuli 5
+
+Tehdyt tehtävät:
+
+- Tehtävä 1: 2p
+- Tehtävä 2: 3p
+- Tehtävä 5: 2p
+- Tehtävä 6: 4p
+
+Yhteensä: 11p
